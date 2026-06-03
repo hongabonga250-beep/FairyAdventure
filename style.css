@@ -1,0 +1,103 @@
+body{
+    margin:0;
+    overflow:hidden;
+    width:100vw;
+    height:100vh;
+
+    background-image:url("background.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    font-family:Arial;
+}
+
+#ui{
+    position:fixed;
+    top:20px;
+    left:20px;
+
+    display:flex;
+    gap:30px;
+
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+
+    text-shadow:3px 3px 8px black;
+    z-index:999;
+}
+
+#player{
+    position:absolute;
+
+    left:100px;
+    top:350px;
+
+    width:140px;
+    height:auto;
+
+    z-index:10;
+
+    animation:floatFairy 2s infinite ease-in-out;
+}
+
+@keyframes floatFairy{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+#star{
+    position:absolute;
+
+    left:700px;
+    top:350px;
+
+    font-size:70px;
+
+    filter:drop-shadow(0 0 15px gold);
+
+    z-index:5;
+}
+
+#enemy{
+    position:absolute;
+
+    left:1200px;
+    top:500px;
+
+    font-size:80px;
+
+    z-index:5;
+}
+
+#startScreen{
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.5);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+
+    z-index:9999;
+}
+
+#startScreen h1{
+    font-size:60px;
+}
+
+#startScreen button{
+    padding:15px 30px;
+    font-size:24px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+}
